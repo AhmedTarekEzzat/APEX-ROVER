@@ -2,10 +2,7 @@
 
 **APEX ROVER** is a smart safety and environmental monitoring rover built using **ESP32** and **ESP32-CAM**. Designed for hazardous or hard-to-reach environments, the system combines real-time Bluetooth manual control, cloud-based multi-sensor telemetry via **Blynk IoT**, and a low-latency **MJPEG Live Video Dashboard** hosted on a dual-port HTTP server.
 
-<p align="center">
-  <img src="assets/rover_front.jpg" width="45%" alt="APEX ROVER Front View" />
-  <img src="assets/rover_night.jpg" width="45%" alt="APEX ROVER Night Vision & Headlights" />
-</p>
+
 
 ---
 
